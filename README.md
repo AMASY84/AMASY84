@@ -29,3 +29,5 @@ Next.js · React · TypeScript · Node.js · PWA · Tailwind CSS · Playwright
 Open to remote projects worldwide, in English or Spanish: web apps, SaaS and internal tools.
 
 [amir@vashtstudio.com](mailto:amir@vashtstudio.com) · [vashtstudio.com](https://vashtstudio.com) · [LinkedIn](https://www.linkedin.com/in/amasy) · Yazd, Iran
+
+Instagram: [@vashtstudio](https://www.instagram.com/vashtstudio/) · [@vashtstudio_ir](https://www.instagram.com/vashtstudio_ir/) · [@giyancloud](https://www.instagram.com/giyancloud/)
